@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gov-blue: #1a365d;
+  --color-gov-gold: #c05621;
+  --color-gov-saffron: #ff9933;
+  --color-gov-green: #138808;
+  --color-gov-navy: #000080;
+}
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Inter', sans-serif;
+}
+
+@layer components {
+  .btn-gov {
+    @apply bg-gov-blue text-white px-6 py-2 rounded-md font-semibold hover:bg-gov-navy transition-colors duration-200 shadow-sm;
+  }
+  .card-gov {
+    @apply bg-white p-6 rounded-xl shadow-lg border border-slate-200;
+  }
+}
